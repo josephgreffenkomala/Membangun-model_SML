@@ -1,0 +1,14 @@
+artifact_uri: file:///D:\MachineLearning\AsahDicoding\MSML\Membangun_model\mlruns/578264421641553993/8f5190aa2f694ad4a327dceffa86f4b5/artifacts
+end_time: 1767480244160
+entry_point_name: ''
+experiment_id: '578264421641553993'
+lifecycle_stage: active
+run_id: 8f5190aa2f694ad4a327dceffa86f4b5
+run_name: rf_tuned_20260104_054345
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767480226401
+status: 3
+tags: []
+user_id: komalagreffen

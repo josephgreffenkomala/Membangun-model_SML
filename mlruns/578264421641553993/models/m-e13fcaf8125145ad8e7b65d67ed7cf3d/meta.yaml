@@ -1,0 +1,10 @@
+artifact_location: file:///D:\MachineLearning\AsahDicoding\MSML\Membangun_model\mlruns/578264421641553993/models/m-e13fcaf8125145ad8e7b65d67ed7cf3d/artifacts
+creation_timestamp: 1767480237395
+experiment_id: '578264421641553993'
+last_updated_timestamp: 1767480244131
+model_id: m-e13fcaf8125145ad8e7b65d67ed7cf3d
+model_type: null
+name: model
+source_run_id: 8f5190aa2f694ad4a327dceffa86f4b5
+status: 2
+status_message: null
